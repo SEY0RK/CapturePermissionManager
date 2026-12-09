@@ -58,7 +58,7 @@ jobs:
           fi
           echo "=== 证书指纹 ==="
           "$APKSIGNER" verify --print-certs "$APK" | tee cert.txt
-          EXPECTED="1fae345bdd6990b50c223ad2e350df0c51ced5092809d5c0bd50f23fbd75"
+          EXPECTED="1fae345bdd6990b5450c223ad2e350df0c51ce55d7092809d5c0bd50f23fbd75"
           ACTUAL=$(grep -i "SHA-256 digest" cert.txt | head -1 | sed 's/.*: //' | tr -d ':')
           echo "expected=$EXPECTED"
           echo "actual=$ACTUAL"
