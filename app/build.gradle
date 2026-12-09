@@ -46,6 +46,7 @@ android {
 
 dependencies {
     // Shizuku：以 shell 权限执行 appops 命令，无需 root
-    implementation 'dev.rikka.shizuku:api:13.1.5'
-    implementation 'dev.rikka.shizuku:provider:13.1.5'
+    // 13.1.0 的 Shizuku.newProcess() 是 public；13.1.5 起改为 private，故锁定此版本
+    implementation 'dev.rikka.shizuku:api:13.1.0'
+    implementation 'dev.rikka.shizuku:provider:13.1.0'
 }
