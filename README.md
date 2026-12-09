@@ -41,3 +41,5 @@ adb shell cmd appops set org.autojs.autojspro PROJECT_MEDIA allow
 代码在 GitHub Actions 云端构建。签名密钥存放于仓库 Secrets，取不到密钥时构建直接失败（不会生成新密钥，避免旧包无法升级）。构建后自动校验证书 SHA-256 指纹。
 
 证书指纹：`1F:AE:34:5B:DD:69:90:B5:45:0C:22:3A:D2:E3:50:DF:0C:51:CE:55:D7:09:28:09:D5:C0:BD:50:F2:3F:BD:75`
+
+（无冒号形式：`1fae345bdd6990b5450c223ad2e350df0c51ce55d7092809d5c0bd50f23fbd75`）
