@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">截图权限管理器</string>
+    <string name="shizuku_not_installed">未安装 Shizuku，请先安装并激活</string>
+    <string name="shizuku_not_running">Shizuku 未运行，请打开 Shizuku 应用启动它</string>
+    <string name="shizuku_need_auth">需要授权 Shizuku，点下方按钮申请</string>
+    <string name="shizuku_ready">Shizuku 已就绪，可一键管理截图权限</string>
+    <string name="btn_request_shizuku">申请 Shizuku 授权</string>
+    <string name="btn_open_shizuku">打开 Shizuku</string>
+    <string name="btn_grant">授予截图权限</string>
+    <string name="btn_revoke">撤销截图权限</string>
+    <string name="btn_refresh">刷新</string>
+    <string name="hint_search">搜索应用名称或包名</string>
+    <string name="status_allowed">已允许</string>
+    <string name="status_ask">未设置（每次弹窗）</string>
+    <string name="status_denied">已拒绝</string>
+    <string name="status_unknown">未知</string>
+    <string name="label_target_hint">优先选中 AutoX.js（脚本真正用它截屏）</string>
+    <string name="done">执行成功</string>
+    <string name="failed">执行失败</string>
+    <string name="no_root_no_shizuku">当前无 root 且 Shizuku 不可用</string>
+</resources>
